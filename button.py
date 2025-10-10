@@ -4,30 +4,42 @@ from pyrogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 def main_menu():
     main_menu = [
         [
-            InlineKeyboardButton("VVIP INDOVIRAL", callback_data="VVIP_INDOVIRAL"),
-            InlineKeyboardButton("VVIP HIJAB", callback_data="VVIP_HIJAB")
+            InlineKeyboardButton("KESATU", callback_data="KESATU"),
+            InlineKeyboardButton("KEDUA", callback_data="KEDUA")
         ],
         [
-            InlineKeyboardButton("VVIP OMETV", callback_data="VVIP_OMETV"),
-            InlineKeyboardButton("VVIP SQUIRT", callback_data="VVIP_SQUIRT")
+            InlineKeyboardButton("KETIGA", callback_data="KETIGA"),
+            InlineKeyboardButton("KEEMPAT", callback_data="KEEMPAT")
         ],
         [
-            InlineKeyboardButton("VVIP ONLYFANS", callback_data="VVIP_ONLYFANS"),
-            InlineKeyboardButton("VVIP LIVERECORD", callback_data="VVIP_LIVERECORD")
+            InlineKeyboardButton("KELIMA", callback_data="KELIMA"),
+            InlineKeyboardButton("KEENAM", callback_data="KEENAM")
         ],
         [
-            InlineKeyboardButton("VVIP COLMEK", callback_data="VVIP_COLMEK"),
-            InlineKeyboardButton("VVIP COSPLAY", callback_data="VVIP_COSPLAY")
+            InlineKeyboardButton("KETUJUH", callback_data="KETUJUH"),
+            InlineKeyboardButton("KEDELAPAN", callback_data="KEDELAPAN")
         ],
         [
-            InlineKeyboardButton("VVIP JAV", callback_data="VVIP_JAV"),
-            InlineKeyboardButton("VVIP LUAR", callback_data="VVIP_LUAR")
+            InlineKeyboardButton("KESEMBILAN", callback_data="KESEMBILAN"),
+            InlineKeyboardButton("KESEPULUH", callback_data="KESEPULUH")
         ],
         [
-            InlineKeyboardButton("JOIN SEMUA", callback_data="JOIN_SEMUA")
+            InlineKeyboardButton("JOIN SEMUA", callback_data="join_semua")
         ],
         [
             InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
         ]
     ]
     return InlineKeyboardMarkup(main_menu)
+
+def bayar_menu():
+    mbuttons = [
+        [
+            InlineKeyboardButton("LANJUTKAN PEMBAYARAN", callback_data="BAYAR_MENU"),
+        ],
+        [
+            InlineKeyboardButton("MENU UTAMA", callback_data="MENU"),
+            InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
+        ]
+    ]
+    return InlineKeyboardMarkup(mbuttons)
