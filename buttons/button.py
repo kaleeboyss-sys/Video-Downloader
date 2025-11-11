@@ -27,6 +27,9 @@ def main_menu():
             InlineKeyboardButton("JOIN SEMUA", callback_data="join_semua")
         ],
         [
+            InlineKeyboardButton("PROMO VVIP", callback_data="PROMO_VVIP")
+        ],
+        [
             InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
         ]
     ]
@@ -38,8 +41,35 @@ def bayar_menu():
             InlineKeyboardButton("LANJUTKAN PEMBAYARAN", callback_data="BAYAR_MENU"),
         ],
         [
-            InlineKeyboardButton("MENU UTAMA", callback_data="MENU"),
+            InlineKeyboardButton("KEMBALI", callback_data="MENU"),
             InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
         ]
     ]
     return InlineKeyboardMarkup(mbuttons)
+
+def promo_menu():
+    promot = [
+        [
+            InlineKeyboardButton("PROMO 1", callback_data="PROMO_SATU"),
+            InlineKeyboardButton("PROMO 2", callback_data="PROMO_DUA")
+        ],
+        [
+            InlineKeyboardButton("PROMO 3", callback_data="PROMO_SEMUA")
+        ],
+        [
+            InlineKeyboardButton("KEMBALI", callback_data="MENU"),
+            InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
+        ]
+    ]
+    return InlineKeyboardMarkup(promot)
+
+def transfer_menu():
+    transfer = [
+        [
+            InlineKeyboardButton("✅ SUDAH BAYAR", callback_data="SUDAH_BAYAR")
+        ],
+        [
+            InlineKeyboardButton("❌ CANCEL", callback_data="CANCEL_BAYAR")
+        ]
+    ]
+    return InlineKeyboardMarkup(transfer)
