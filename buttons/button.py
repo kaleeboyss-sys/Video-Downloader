@@ -4,30 +4,31 @@ from pyrogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 def main_menu():
     main_menu = [
         [
-            InlineKeyboardButton("KESATU", callback_data="KESATU"),
-            InlineKeyboardButton("KEDUA", callback_data="KEDUA")
+            InlineKeyboardButton("📦PROMO VVIP", callback_data="PROMO_VVIP"),
+            InlineKeyboardButton("📦VVIP BIASA", callback_data="VVIP_BIASA")
         ],
         [
-            InlineKeyboardButton("KETIGA", callback_data="KETIGA"),
-            InlineKeyboardButton("KEEMPAT", callback_data="KEEMPAT")
+            InlineKeyboardButton("📦JOIN SEMUA", callback_data="join_semua")
         ],
         [
-            InlineKeyboardButton("KELIMA", callback_data="KELIMA"),
-            InlineKeyboardButton("KEENAM", callback_data="KEENAM")
+            InlineKeyboardButton("📂VVIP INDOVIRAL", callback_data="KESATU"),
+            InlineKeyboardButton("📂VVIP HIJAB", callback_data="KEDUA")
         ],
         [
-            InlineKeyboardButton("KETUJUH", callback_data="KETUJUH"),
-            InlineKeyboardButton("KEDELAPAN", callback_data="KEDELAPAN")
+            InlineKeyboardButton("📂VVIP OMETV", callback_data="KETIGA"),
+            InlineKeyboardButton("📂VVIP JAV", callback_data="KEEMPAT")
         ],
         [
-            InlineKeyboardButton("KESEMBILAN", callback_data="KESEMBILAN"),
-            InlineKeyboardButton("KESEPULUH", callback_data="KESEPULUH")
+            InlineKeyboardButton("📂VVIP SQUIRT", callback_data="KELIMA"),
+            InlineKeyboardButton("📂VVIP LIVERECORD", callback_data="KEENAM")
         ],
         [
-            InlineKeyboardButton("JOIN SEMUA", callback_data="join_semua")
+            InlineKeyboardButton("📂VVIP ONLYFANS", callback_data="KETUJUH"),
+            InlineKeyboardButton("📂VVIP C0LMEK", callback_data="KEDELAPAN")
         ],
         [
-            InlineKeyboardButton("PROMO VVIP", callback_data="PROMO_VVIP")
+            InlineKeyboardButton("📂VVIP LUAR", callback_data="KESEMBILAN"),
+            InlineKeyboardButton("📂VVIP INTIP", callback_data="KESEPULUH")
         ],
         [
             InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
@@ -38,7 +39,7 @@ def main_menu():
 def bayar_menu():
     mbuttons = [
         [
-            InlineKeyboardButton("LANJUTKAN PEMBAYARAN", callback_data="BAYAR_MENU"),
+            InlineKeyboardButton("💸LANJUTKAN PEMBAYARAN", callback_data="BAYAR_MENU"),
         ],
         [
             InlineKeyboardButton("KEMBALI", callback_data="MENU"),
@@ -63,13 +64,37 @@ def promo_menu():
     ]
     return InlineKeyboardMarkup(promot)
 
-def transfer_menu():
-    transfer = [
+def menu_biasa():
+    menu_biasa = [
         [
-            InlineKeyboardButton("✅ SUDAH BAYAR", callback_data="SUDAH_BAYAR")
+            InlineKeyboardButton("📦PROMO VVIP", callback_data="PROMO_VVIP"),
+            InlineKeyboardButton("📦VVIP BIASA", callback_data="VVIP_BIASA")
         ],
         [
-            InlineKeyboardButton("❌ CANCEL", callback_data="CANCEL_BAYAR")
+            InlineKeyboardButton("📦JOIN SEMUA", callback_data="join_semua")
+        ],
+        [
+            InlineKeyboardButton("📂VVIP INDOVIRAL", callback_data="KESATU"),
+            InlineKeyboardButton("📂VVIP HIJAB", callback_data="KEDUA")
+        ],
+        [
+            InlineKeyboardButton("📂VVIP OMETV", callback_data="KETIGA"),
+            InlineKeyboardButton("📂VVIP JAV", callback_data="KEEMPAT")
+        ],
+        [
+            InlineKeyboardButton("📂VVIP SQUIRT", callback_data="KELIMA"),
+            InlineKeyboardButton("📂VVIP LIVERECORD", callback_data="KEENAM")
+        ],
+        [
+            InlineKeyboardButton("📂VVIP ONLYFANS", callback_data="KETUJUH"),
+            InlineKeyboardButton("📂VVIP C0LMEK", callback_data="KEDELAPAN")
+        ],
+        [
+            InlineKeyboardButton("📂VVIP LUAR", callback_data="KESEMBILAN"),
+            InlineKeyboardButton("📂VVIP INTIP", callback_data="KESEPULUH")
+        ],
+        [
+            InlineKeyboardButton("❌ Tutup", callback_data="TUTUP")
         ]
     ]
-    return InlineKeyboardMarkup(transfer)
+    return InlineKeyboardMarkup(main_menu)
